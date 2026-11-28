@@ -1,8 +1,8 @@
 # Job Scout — Watchlist
 
-_Auto-generated 2026-11-27 23:17. Watched via the public Greenhouse / Lever / Ashby APIs._
+_Auto-generated 2026-11-28 22:08. Watched via the public Greenhouse / Lever / Ashby APIs._
 
-## ✅ Watching (205 companies)
+## ✅ Watching (207 companies)
 
 | Company | Source | Platform | Matches / Total |
 |---|---|---|---|
@@ -28,15 +28,15 @@ _Auto-generated 2026-11-27 23:17. Watched via the public Greenhouse / Lever / As
 | Augment | curated | greenhouse | 0 / 0 |
 | Base Power | auto | ashby | 4 / 199 |
 | Baseten | auto | ashby | 10 / 112 |
-| Benchling | auto | ashby | 9 / 63 |
+| Benchling | auto | ashby | 9 / 61 |
 | Bland | curated | ashby | 2 / 13 |
 | Bloomreach | curated | greenhouse | 2 / 56 |
 | Blueshift | auto | greenhouse | 0 / 1 |
 | Braintrust | auto | ashby | 2 / 35 |
 | Braze | auto | greenhouse | 20 / 357 |
 | Brex | auto | greenhouse | 20 / 266 |
-| Candid Health | auto (new today) | ashby | 4 / 30 |
-| CaptivateIQ | auto (new today) | ashby | 4 / 21 |
+| Candid Health | auto | ashby | 6 / 32 |
+| CaptivateIQ | auto | ashby | 4 / 21 |
 | Cartesia | auto | ashby | 2 / 21 |
 | Cavnue | auto | greenhouse | 0 / 0 |
 | Cerebras | auto | ashby | 1 / 134 |
@@ -46,7 +46,7 @@ _Auto-generated 2026-11-27 23:17. Watched via the public Greenhouse / Lever / As
 | Clarify | auto | ashby | 1 / 4 |
 | Clay | curated | ashby | 9 / 62 |
 | ClickHouse | auto | ashby | 15 / 210 |
-| Cloudflare | curated | greenhouse | 29 / 533 |
+| Cloudflare | curated | greenhouse | 29 / 532 |
 | CodeRabbit | auto | ashby | 6 / 60 |
 | Cognition | auto | ashby | 6 / 120 |
 | Cohere | curated | ashby | 1 / 121 |
@@ -61,7 +61,7 @@ _Auto-generated 2026-11-27 23:17. Watched via the public Greenhouse / Lever / As
 | Cursor (Anysphere) | auto | ashby | 2 / 87 |
 | Customer.io | auto | greenhouse | 3 / 22 |
 | Databricks | curated | greenhouse | 39 / 889 |
-| Datadog | auto | greenhouse | 29 / 390 |
+| Datadog | auto | greenhouse | 29 / 392 |
 | Decagon | curated | ashby | 8 / 101 |
 | Deepgram | auto | ashby | 8 / 40 |
 | Deepnote | auto | ashby | 0 / 3 |
@@ -70,7 +70,7 @@ _Auto-generated 2026-11-27 23:17. Watched via the public Greenhouse / Lever / As
 | Distyl | auto | ashby | 0 / 24 |
 | Dovetail | auto | ashby | 0 / 4 |
 | Drata | auto | ashby | 8 / 23 |
-| Dust | auto | ashby | 1 / 36 |
+| Dust | auto | ashby | 1 / 35 |
 | ElevenLabs | auto | ashby | 3 / 109 |
 | Elicit | auto | ashby | 1 / 13 |
 | EliseAI | auto | ashby | 13 / 107 |
@@ -85,8 +85,8 @@ _Auto-generated 2026-11-27 23:17. Watched via the public Greenhouse / Lever / As
 | Figma | auto | greenhouse | 11 / 140 |
 | Figure | curated | greenhouse | 2 / 30 |
 | Fivetran | auto | greenhouse | 14 / 200 |
-| Flexport | auto | greenhouse | 4 / 209 |
-| Form Energy | auto | ashby | 0 / 211 |
+| Flexport | auto | greenhouse | 4 / 207 |
+| Form Energy | auto | ashby | 0 / 210 |
 | Gainsight | auto | ashby | 2 / 18 |
 | Gamma | auto | ashby | 2 / 19 |
 | Genspark | auto | ashby | 0 / 8 |
@@ -95,7 +95,7 @@ _Auto-generated 2026-11-27 23:17. Watched via the public Greenhouse / Lever / As
 | Google | curated | google | 34 / 63 |
 | Gorgias | auto | ashby | 0 / 15 |
 | Group14 Technologies | auto | greenhouse | 2 / 9 |
-| Gusto | auto | greenhouse | 6 / 86 |
+| Gusto | auto | greenhouse | 6 / 85 |
 | Harness | auto | greenhouse | 6 / 68 |
 | Harvey | curated | ashby | 45 / 387 |
 | Headway | auto | ashby | 8 / 87 |
@@ -131,7 +131,7 @@ _Auto-generated 2026-11-27 23:17. Watched via the public Greenhouse / Lever / As
 | Luma AI | curated | ashby | 0 / 10 |
 | Lyft | curated | greenhouse | 6 / 143 |
 | Magic | curated | ashby | 0 / 8 |
-| Mercor | auto | ashby | 12 / 109 |
+| Mercor | auto | ashby | 12 / 107 |
 | Mercury | auto | greenhouse | 10 / 67 |
 | Mixpanel | auto | greenhouse | 9 / 41 |
 | Modal | auto | ashby | 5 / 53 |
@@ -151,6 +151,7 @@ _Auto-generated 2026-11-27 23:17. Watched via the public Greenhouse / Lever / As
 | Orb | auto | ashby | 0 / 0 |
 | Outset | auto | ashby | 5 / 32 |
 | Paddle | auto | ashby | 0 / 13 |
+| Pelago | auto (new today) | greenhouse | 2 / 12 |
 | PermitFlow | auto | ashby | 6 / 24 |
 | Perplexity | curated | ashby | 15 / 150 |
 | Plaid | auto | ashby | 15 / 144 |
@@ -169,7 +170,7 @@ _Auto-generated 2026-11-27 23:17. Watched via the public Greenhouse / Lever / As
 | Replit | auto | ashby | 1 / 38 |
 | RevenueCat | auto | ashby | 0 / 11 |
 | Rime | auto | ashby | 0 / 2 |
-| Samsara | auto | greenhouse | 32 / 292 |
+| Samsara | auto | greenhouse | 35 / 299 |
 | Saronic | auto | ashby | 8 / 312 |
 | Scale AI | auto | greenhouse | 9 / 158 |
 | Serve Robotics | auto | ashby | 1 / 13 |
@@ -183,7 +184,7 @@ _Auto-generated 2026-11-27 23:17. Watched via the public Greenhouse / Lever / As
 | Span | auto | ashby | 2 / 31 |
 | Stigg | auto | ashby | 0 / 2 |
 | Stripe | auto | greenhouse | 59 / 771 |
-| Suki AI | auto | greenhouse | 1 / 9 |
+| Suki AI | auto | greenhouse | 1 / 10 |
 | Suno | auto | ashby | 3 / 58 |
 | Supabase | auto | ashby | 8 / 82 |
 | Sweep | auto | ashby | 1 / 7 |
@@ -193,13 +194,14 @@ _Auto-generated 2026-11-27 23:17. Watched via the public Greenhouse / Lever / As
 | Terawatt Infrastructure | auto | lever | 0 / 12 |
 | Thinking Machines Lab | auto | ashby | 5 / 60 |
 | Together AI | auto | greenhouse | 7 / 80 |
-| Uber | curated | uber | 48 / 847 |
+| Uber | curated | uber | 48 / 848 |
 | Unstructured | auto | ashby | 0 / 4 |
 | Vanta | auto | ashby | 8 / 61 |
 | Vapi | curated | ashby | 1 / 5 |
 | Vercel | auto | greenhouse | 6 / 85 |
 | Verkada | auto | greenhouse | 17 / 349 |
 | Verkor | auto | lever | 0 / 40 |
+| Vetcove | auto (new today) | ashby | 4 / 28 |
 | Waabi | auto | lever | 4 / 80 |
 | Watershed | auto | ashby | 4 / 42 |
 | Waymo | auto | greenhouse | 29 / 354 |
@@ -212,10 +214,8 @@ _Auto-generated 2026-11-27 23:17. Watched via the public Greenhouse / Lever / As
 | Zapier | auto | ashby | 0 / 9 |
 | Zoox | curated | lever | 28 / 246 |
 
-## ⏳ In discovery backlog — 55 left (~2 added/day)
+## ⏳ In discovery backlog — 53 left (~2 added/day)
 
-- Vetcove — 
-- Pelago — 
 - Prolific — 
 - ClassDojo — 
 - Conveo — 

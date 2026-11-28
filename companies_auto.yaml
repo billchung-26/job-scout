@@ -502,3 +502,9 @@ companies:
 - name: Candid Health
   ats: ashby
   slug: candidhealth
+- name: Vetcove
+  ats: ashby
+  slug: vetcove
+- name: Pelago
+  ats: greenhouse
+  slug: pelago
