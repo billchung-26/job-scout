@@ -508,3 +508,9 @@ companies:
 - name: Pelago
   ats: greenhouse
   slug: pelago
+- name: Prolific
+  ats: greenhouse
+  slug: prolific
+- name: ClassDojo
+  ats: ashby
+  slug: classdojo
