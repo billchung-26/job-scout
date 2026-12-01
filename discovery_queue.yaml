@@ -1,11 +1,5 @@
 # Discovery backlog. scout.py promotes the top 2 each run.
 queue:
-- name: Conveo
-  ats: ashby
-  slug: conveo
-- name: Mintlify
-  ats: ashby
-  slug: mintlify
 - name: Oneleet
   ats: ashby
   slug: oneleet

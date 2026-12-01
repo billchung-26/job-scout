@@ -514,3 +514,9 @@ companies:
 - name: ClassDojo
   ats: ashby
   slug: classdojo
+- name: Conveo
+  ats: ashby
+  slug: conveo
+- name: Mintlify
+  ats: ashby
+  slug: mintlify
