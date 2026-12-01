@@ -245,3 +245,8 @@ applied:
   - {company: Intercom, role: "Senior Forward Deployed Product Manager (NYC)", url: "https://job-boards.greenhouse.io/intercom/jobs/8417303"}
   - {company: Commure, role: "Senior Product Manager, Ambient", url: "https://jobs.ashbyhq.com/Commure/230aba3f-d905-45a9-8d38-a05716e9fbbf"}
   - {company: Vetcove, role: "Senior Product Manager", url: "https://jobs.ashbyhq.com/Vetcove/ab52e312-c206-4a8f-8fa2-7a2be5bafbe7"}
+  # --- applied 2026-12-01 (mark_applied.py) ---
+  - {company: Candid Health, role: "Product Manager", url: "https://jobs.ashbyhq.com/candidhealth/6695d8d8-54ee-4acf-9bd9-7d3e05264e51"}
+  - {company: Datadog, role: "Senior Platform Product Manager, FinOps", url: "https://careers.datadoghq.com/detail/8414413/?gh_jid=8414413"}
+  - {company: Uber, role: "Sr Product Manager, Mobility Matching", url: "https://jobs.uber.com/en/jobs/304547/"}
+  - {company: ClassDojo, role: "Monetization Growth Product Manager", url: "https://jobs.ashbyhq.com/ClassDojo/c13ff9a3-71a1-4353-83e1-de5cbbf14a37"}
