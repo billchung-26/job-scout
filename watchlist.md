@@ -1,6 +1,6 @@
 # Job Scout — Watchlist
 
-_Auto-generated 2026-12-01 07:49. Watched via the public Greenhouse / Lever / Ashby APIs._
+_Auto-generated 2026-12-01 08:03. Watched via the public Greenhouse / Lever / Ashby APIs._
 
 ## ✅ Watching (209 companies)
 
@@ -9,7 +9,7 @@ _Auto-generated 2026-12-01 07:49. Watched via the public Greenhouse / Lever / As
 | 1X | auto | ashby | 0 / 116 |
 | Abridge | auto | ashby | 2 / 34 |
 | Ada | curated | greenhouse | 0 / 0 |
-| Airbnb | curated | greenhouse | 10 / 190 |
+| Airbnb | curated | greenhouse | 10 / 191 |
 | Airbyte | auto | ashby | 0 / 14 |
 | Alpaca | auto | greenhouse | 12 / 66 |
 | Ambience | auto | ashby | 2 / 19 |
@@ -182,7 +182,7 @@ _Auto-generated 2026-12-01 07:49. Watched via the public Greenhouse / Lever / As
 | Simon Data | auto | ashby | 0 / 2 |
 | Sixfold | auto | greenhouse | 2 / 3 |
 | Skydio | auto | ashby | 11 / 187 |
-| Snowflake | curated | ashby | 18 / 382 |
+| Snowflake | curated | ashby | 18 / 383 |
 | Sourcegraph | curated | greenhouse | 0 / 7 |
 | Span | auto | ashby | 2 / 33 |
 | Stigg | auto | ashby | 0 / 2 |
@@ -197,7 +197,7 @@ _Auto-generated 2026-12-01 07:49. Watched via the public Greenhouse / Lever / As
 | Terawatt Infrastructure | auto | lever | 0 / 12 |
 | Thinking Machines Lab | auto | ashby | 5 / 59 |
 | Together AI | auto | greenhouse | 8 / 81 |
-| Uber | curated | uber | 47 / 844 |
+| Uber | curated | uber | 47 / 842 |
 | Unstructured | auto | ashby | 0 / 4 |
 | Vanta | auto | ashby | 8 / 60 |
 | Vapi | curated | ashby | 1 / 5 |

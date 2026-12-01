@@ -1619,12 +1619,12 @@
   "https://jobs.ashbyhq.com/ClassDojo/62c64f94-25b7-4794-af48-87b25e10db62": "2026-11-29",
   "https://jobs.ashbyhq.com/ClassDojo/f218ba6d-3a17-43bb-96f2-f4d7bd7f8f70": "2026-11-29",
   "https://jobs.ashbyhq.com/Mintlify/108d6b90-b2ce-4583-bf32-9c164cf89ed0": "2026-12-01",
-  "https://jobs.ashbyhq.com/cursor/cddb7c29-39e2-431d-af11-029edd4207c4": "2026-11-09",
-  "https://jobs.ashbyhq.com/cursor/e7857cc6-cfe3-4e6e-aa23-9c48b09c4416": "2026-11-10",
   "https://job-boards.eu.greenhouse.io/parloa/jobs/4989652101": "2026-09-30",
   "https://job-boards.greenhouse.io/xai/jobs/5277343007": "2026-10-27",
   "https://job-boards.greenhouse.io/xai/jobs/5210378007": "2026-08-18",
   "https://job-boards.greenhouse.io/xai/jobs/5300875007": "2026-11-18",
+  "https://jobs.ashbyhq.com/cursor/cddb7c29-39e2-431d-af11-029edd4207c4": "2026-11-09",
+  "https://jobs.ashbyhq.com/cursor/e7857cc6-cfe3-4e6e-aa23-9c48b09c4416": "2026-11-10",
   "__companies__": {
     "Anthropic": [
       "https://job-boards.greenhouse.io/anthropic/jobs/5434369008",
@@ -3556,19 +3556,19 @@
     "Mintlify": [
       "https://jobs.ashbyhq.com/Mintlify/108d6b90-b2ce-4583-bf32-9c164cf89ed0"
     ],
-    "Cursor (Anysphere)": [
-      "https://jobs.ashbyhq.com/cursor/cddb7c29-39e2-431d-af11-029edd4207c4",
-      "https://jobs.ashbyhq.com/cursor/e7857cc6-cfe3-4e6e-aa23-9c48b09c4416"
-    ],
-    "Mistral": [],
     "Parloa": [
       "https://job-boards.eu.greenhouse.io/parloa/jobs/4989652101"
     ],
+    "Mistral": [],
+    "Sana": [],
     "xAI": [
       "https://job-boards.greenhouse.io/xai/jobs/5277343007",
       "https://job-boards.greenhouse.io/xai/jobs/5210378007",
       "https://job-boards.greenhouse.io/xai/jobs/5300875007"
     ],
-    "Sana": []
+    "Cursor (Anysphere)": [
+      "https://jobs.ashbyhq.com/cursor/cddb7c29-39e2-431d-af11-029edd4207c4",
+      "https://jobs.ashbyhq.com/cursor/e7857cc6-cfe3-4e6e-aa23-9c48b09c4416"
+    ]
   }
 }
