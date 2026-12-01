@@ -1,6 +1,6 @@
 # Job Scout — Watchlist
 
-_Auto-generated 2026-12-01 08:03. Watched via the public Greenhouse / Lever / Ashby APIs._
+_Auto-generated 2026-12-01 09:17. Watched via the public Greenhouse / Lever / Ashby APIs._
 
 ## ✅ Watching (209 companies)
 
@@ -15,7 +15,7 @@ _Auto-generated 2026-12-01 08:03. Watched via the public Greenhouse / Lever / As
 | Ambience | auto | ashby | 2 / 19 |
 | AMD | curated | jibe | 45 / 634 |
 | Amperity | curated | greenhouse | 0 / 15 |
-| Amplitude | auto | ashby | 5 / 45 |
+| Amplitude | auto | ashby | 5 / 47 |
 | Anthropic | curated | greenhouse | 54 / 630 |
 | Antora Energy | auto | greenhouse | 2 / 43 |
 | Anyscale | auto | ashby | 1 / 24 |
@@ -61,7 +61,7 @@ _Auto-generated 2026-12-01 08:03. Watched via the public Greenhouse / Lever / As
 | Cresta | curated | greenhouse | 4 / 73 |
 | Crusoe | auto | ashby | 12 / 298 |
 | Customer.io | auto | greenhouse | 3 / 22 |
-| Databricks | curated | greenhouse | 38 / 881 |
+| Databricks | curated | greenhouse | 38 / 880 |
 | Datadog | auto | greenhouse | 30 / 391 |
 | Decagon | curated | ashby | 8 / 94 |
 | Deepgram | auto | ashby | 8 / 40 |
@@ -83,17 +83,17 @@ _Auto-generated 2026-12-01 08:03. Watched via the public Greenhouse / Lever / As
 | Fal | auto | ashby | 1 / 50 |
 | Federato | auto | greenhouse | 0 / 9 |
 | Fervo | auto | greenhouse | 1 / 60 |
-| Figma | auto | greenhouse | 10 / 134 |
+| Figma | auto | greenhouse | 10 / 135 |
 | Figure | curated | greenhouse | 2 / 33 |
 | Fivetran | auto | greenhouse | 14 / 185 |
-| Flexport | auto | greenhouse | 4 / 208 |
+| Flexport | auto | greenhouse | 4 / 209 |
 | Form Energy | auto | ashby | 0 / 206 |
 | Gainsight | auto | ashby | 2 / 18 |
 | Gamma | auto | ashby | 2 / 19 |
 | Genspark | auto | ashby | 0 / 8 |
 | Glean | curated | greenhouse | 15 / 119 |
 | Gong | auto | greenhouse | 1 / 77 |
-| Google | curated | google | 34 / 63 |
+| Google | curated | google | 41 / 75 |
 | Gorgias | auto | ashby | 0 / 15 |
 | Group14 Technologies | auto | greenhouse | 2 / 9 |
 | Gusto | auto | greenhouse | 6 / 84 |
@@ -137,15 +137,15 @@ _Auto-generated 2026-12-01 08:03. Watched via the public Greenhouse / Lever / As
 | Mintlify | auto | ashby | 1 / 5 |
 | Mixpanel | auto | greenhouse | 9 / 39 |
 | Modal | auto | ashby | 5 / 52 |
-| MongoDB | auto | greenhouse | 15 / 417 |
+| MongoDB | auto | greenhouse | 15 / 419 |
 | MotherDuck | auto | ashby | 0 / 5 |
 | Motional | auto | greenhouse | 3 / 75 |
 | n8n | auto | ashby | 0 / 83 |
-| Nabla | auto | ashby | 1 / 10 |
+| Nabla | auto | ashby | 1 / 11 |
 | Notion | auto | ashby | 13 / 177 |
 | Nuro | curated | greenhouse | 10 / 106 |
 | Observe.AI | auto | greenhouse | 1 / 10 |
-| Okta | auto | greenhouse | 13 / 358 |
+| Okta | auto | greenhouse | 13 / 359 |
 | Omni | auto | ashby | 2 / 32 |
 | OpenAI | curated | ashby | 69 / 864 |
 | OpenEvidence | auto | ashby | 0 / 0 |
@@ -173,7 +173,7 @@ _Auto-generated 2026-12-01 08:03. Watched via the public Greenhouse / Lever / As
 | Replit | auto | ashby | 1 / 39 |
 | RevenueCat | auto | ashby | 0 / 11 |
 | Rime | auto | ashby | 0 / 2 |
-| Samsara | auto | greenhouse | 36 / 307 |
+| Samsara | auto | greenhouse | 36 / 306 |
 | Saronic | auto | ashby | 8 / 312 |
 | Scale AI | auto | greenhouse | 8 / 157 |
 | Serve Robotics | auto | ashby | 1 / 13 |
@@ -182,7 +182,7 @@ _Auto-generated 2026-12-01 08:03. Watched via the public Greenhouse / Lever / As
 | Simon Data | auto | ashby | 0 / 2 |
 | Sixfold | auto | greenhouse | 2 / 3 |
 | Skydio | auto | ashby | 11 / 187 |
-| Snowflake | curated | ashby | 18 / 383 |
+| Snowflake | curated | ashby | 18 / 381 |
 | Sourcegraph | curated | greenhouse | 0 / 7 |
 | Span | auto | ashby | 2 / 33 |
 | Stigg | auto | ashby | 0 / 2 |
