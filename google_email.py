@@ -50,7 +50,8 @@ LOCATION_SUFFIX = "United States"   # the alert's search is location=United Stat
 # One job block in the e-mail:  <h5><a href=URL><u>TITLE</u></a></h5>
 #   <span>ORG &ndash; LOCATION<br>AGE</span><span><ul><li>..</li></ul></span>
 _JOB = re.compile(
-    r'<h5[^>]*>\s*<a[^>]*href="([^"]+)"[^>]*>\s*<u>(.*?)</u>\s*</a>\s*</h5>\s*'
+    # href quotes are optional: Gmail's htmlBody leaves attributes unquoted, its plaintextBody quotes them.
+    r'<h5[^>]*>\s*<a[^>]*href="?([^"\s>]+)"?[^>]*>\s*<u>(.*?)</u>\s*</a>\s*</h5>\s*'
     r'<span[^>]*>(.*?)<br>\s*(.*?)</span>\s*'
     r'<span[^>]*>\s*<ul>(.*?)</ul>', re.S)
 _ID = re.compile(r'/jobs/results/(\d+)-([^?]*)')
