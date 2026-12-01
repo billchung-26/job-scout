@@ -206,3 +206,42 @@ applied:
   # --- applied 2026-11-23 (mark_applied.py) ---
   - {company: Radiant, role: "Senior/Principal Product Manager - Infrastructure", url: "https://jobs.ashbyhq.com/radiant/b58edf56-9a76-4d32-815d-9da36d7bfe83"}
   - {company: Radiant, role: "Senior/Principal Product Manager - Observability", url: "https://jobs.ashbyhq.com/radiant/0a5c0093-194f-4ad4-81aa-292aeb3b8ac2"}
+  # --- applied 2026-11-23 (mark_applied.py) ---
+  - {company: Exa, role: "Product Manager, Agentic Search", url: "https://jobs.ashbyhq.com/exa/fd65f37b-2111-4512-bb4b-3a211d487321"}
+  - {company: Skydio, role: "Data Product Manager, Business Operations", url: "https://jobs.ashbyhq.com/skydio/dd943daa-5758-4e17-9bce-b657ddf242e5"}
+  - {company: Figure, role: "Senior Product Manager, Integrations and New Verticals", url: "https://job-boards.greenhouse.io/figure/jobs/8931756002"}
+  - {company: Apple, role: "Senior Product Manager, Customer Support Shopping Applications, Apple Store Online", url: "https://jobs.apple.com/en-us/details/200695979/senior-product-manager-customer-support-shopping-applications-apple-store-online"}
+  - {company: Apple, role: "Engineering Program Manager, Siri AI Performance & Reliability", url: "https://jobs.apple.com/en-us/details/200694916/engineering-program-manager-siri-ai-performance-reliability"}
+  - {company: Mercury, role: "Senior Product Manager - Consumer Credit Card", url: "https://job-boards.greenhouse.io/mercury/jobs/6218705004"}
+  - {company: Mercury, role: "Senior Product Manager - Users", url: "https://job-boards.greenhouse.io/mercury/jobs/6148371004"}
+  # --- applied 2026-11-23 (mark_applied.py) ---
+  - {company: OpenAI, role: "Product Manager, ChatGPT Business Growth", url: "https://jobs.ashbyhq.com/openai/89959eee-bd3a-4564-9c47-e4771c6c1e0f"}
+  - {company: Cloudflare, role: "Senior Product Manager, Observability", url: "https://boards.greenhouse.io/cloudflare/jobs/8370842?gh_jid=8370842"}
+  - {company: Cloudflare, role: "Senior Product Manager, New Database Product", url: "https://boards.greenhouse.io/cloudflare/jobs/8365223?gh_jid=8365223"}
+  - {company: PermitFlow, role: "Product Manager, AI (Staff/Principal)", url: "https://jobs.ashbyhq.com/permitflow/6acf9264-aed4-45b3-854c-ed19283c16d0"}
+  # --- applied 2026-11-23 (mark_applied.py) ---
+  - {company: LangChain, role: "Product Manager, Monetization", url: "https://jobs.ashbyhq.com/langchain/86ba410e-2625-41e4-b430-3f0d7c7477a5"}
+  - {company: Notion, role: "GTM Pricing & Packaging Lead, Commercial Operations", url: "https://jobs.ashbyhq.com/notion/da9a9a45-10e3-4c6a-916f-f89ee4cf29a4"}
+  - {company: Checkr, role: "Senior Product Manager, Verifications", url: "https://job-boards.greenhouse.io/checkr/jobs/8397792"}
+  - {company: Sixfold, role: "Senior Product Manager", url: "https://job-boards.greenhouse.io/sixfold/jobs/4990866008"}
+  # --- applied 2026-11-23 (mark_applied.py) ---
+  - {company: Kong, role: "Product Manager, Billing (Senior Staff)", url: "https://jobs.ashbyhq.com/kong/597a9e92-3ddf-43e4-9121-07fd9d6a6312"}
+  - {company: Kong, role: "Staff Product Manager, AI Management", url: "https://jobs.ashbyhq.com/kong/72375328-ae8e-4090-9fd3-3580878751e2"}
+  - {company: Benchling, role: "Product Manager, Process Execution", url: "https://jobs.ashbyhq.com/benchling/3b50ebb7-4e9e-4ede-aaf7-d5ce91ca7eb3"}
+  - {company: Benchling, role: "Product Manager, Infrastructure", url: "https://jobs.ashbyhq.com/benchling/345fa9cf-c753-4fe0-91a4-1e37e0cde651"}
+  - {company: Benchling, role: "Product Manager, Platform", url: "https://jobs.ashbyhq.com/benchling/358ff26c-7b23-4645-b906-2244c76e2cb2"}
+  # --- applied 2026-11-23 (mark_applied.py) ---
+  - {company: Kalshi, role: "Product Manager - Core Product", url: "https://jobs.ashbyhq.com/kalshi/43b7efec-0c90-4962-addc-611fb67484a7"}
+  - {company: Kalshi, role: "Product Manager, Growth", url: "https://jobs.ashbyhq.com/kalshi/75e8eee4-584e-468f-990d-42c679575b22"}
+  # --- applied 2026-11-23 (mark_applied.py) ---
+  - {company: Uber, role: "Sr Product Manager - Agent Platform and Infrastructure", url: "https://jobs.uber.com/en/jobs/303851/"}
+  - {company: Uber, role: "Sr Product Manager - Uber Parcel", url: "https://jobs.uber.com/en/jobs/303580/"}
+  - {company: Uber, role: "Product Manager II, Agentic AI", url: "https://jobs.uber.com/en/jobs/158309/"}
+  # --- applied 2026-11-24 (mark_applied.py) ---
+  - {company: Mercor, role: "Product Lead, Enterprise AI", url: "https://jobs.ashbyhq.com/mercor/37e45d1d-0905-4cf9-baed-e59af2a2087b"}
+  # --- applied 2026-12-01 (mark_applied.py) ---
+  - {company: CoreWeave, role: "Senior Product Manager, Billing Platform", url: "https://coreweave.com/careers/job?4730531006&board=coreweave&gh_jid=4730531006"}
+  - {company: Hex, role: "Product Manager, Agent Product", url: "https://jobs.ashbyhq.com/hex/974dd244-24f8-4b1a-b799-2c7d93e33bc6"}
+  - {company: Intercom, role: "Senior Forward Deployed Product Manager (NYC)", url: "https://job-boards.greenhouse.io/intercom/jobs/8417303"}
+  - {company: Commure, role: "Senior Product Manager, Ambient", url: "https://jobs.ashbyhq.com/Commure/230aba3f-d905-45a9-8d38-a05716e9fbbf"}
+  - {company: Vetcove, role: "Senior Product Manager", url: "https://jobs.ashbyhq.com/Vetcove/ab52e312-c206-4a8f-8fa2-7a2be5bafbe7"}
