@@ -520,3 +520,9 @@ companies:
 - name: Mintlify
   ats: ashby
   slug: mintlify
+- name: Oneleet
+  ats: ashby
+  slug: oneleet
+- name: Solve Intelligence
+  ats: ashby
+  slug: solveintelligence

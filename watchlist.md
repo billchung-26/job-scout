@@ -1,70 +1,70 @@
 # Job Scout — Watchlist
 
-_Auto-generated 2026-12-01 09:17. Watched via the public Greenhouse / Lever / Ashby APIs._
+_Auto-generated 2026-12-02 12:58. Watched via the public Greenhouse / Lever / Ashby APIs._
 
-## ✅ Watching (209 companies)
+## ✅ Watching (211 companies)
 
 | Company | Source | Platform | Matches / Total |
 |---|---|---|---|
-| 1X | auto | ashby | 0 / 116 |
+| 1X | auto | ashby | 0 / 120 |
 | Abridge | auto | ashby | 2 / 34 |
 | Ada | curated | greenhouse | 0 / 0 |
-| Airbnb | curated | greenhouse | 10 / 191 |
-| Airbyte | auto | ashby | 0 / 14 |
-| Alpaca | auto | greenhouse | 12 / 66 |
-| Ambience | auto | ashby | 2 / 19 |
-| AMD | curated | jibe | 45 / 634 |
+| Airbnb | curated | greenhouse | 10 / 189 |
+| Airbyte | auto | ashby | 0 / 13 |
+| Alpaca | auto | greenhouse | 14 / 69 |
+| Ambience | auto | ashby | 2 / 18 |
+| AMD | curated | jibe | 46 / 635 |
 | Amperity | curated | greenhouse | 0 / 15 |
 | Amplitude | auto | ashby | 5 / 47 |
-| Anthropic | curated | greenhouse | 54 / 630 |
+| Anthropic | curated | greenhouse | 53 / 636 |
 | Antora Energy | auto | greenhouse | 2 / 43 |
-| Anyscale | auto | ashby | 1 / 24 |
-| Apple | curated | apple | 259 / 3476 |
-| Applied Intuition | curated | ashby | 0 / 329 |
+| Anyscale | auto | ashby | 1 / 23 |
+| Apple | curated | apple | 259 / 3501 |
+| Applied Intuition | curated | ashby | 0 / 328 |
 | Archer Aviation | auto | greenhouse | 0 / 1 |
-| Arize | auto | greenhouse | 4 / 20 |
-| Ashby | auto | ashby | 14 / 77 |
+| Arize | auto | greenhouse | 4 / 19 |
+| Ashby | auto | ashby | 14 / 74 |
 | Attio | auto | ashby | 1 / 22 |
 | Augment | curated | greenhouse | 0 / 0 |
-| Base Power | auto | ashby | 4 / 200 |
-| Baseten | auto | ashby | 10 / 109 |
-| Benchling | auto | ashby | 9 / 61 |
-| Bland | curated | ashby | 2 / 13 |
+| Base Power | auto | ashby | 4 / 203 |
+| Baseten | auto | ashby | 10 / 108 |
+| Benchling | auto | ashby | 9 / 60 |
+| Bland | curated | ashby | 2 / 18 |
 | Bloomreach | curated | greenhouse | 1 / 56 |
 | Blueshift | auto | greenhouse | 0 / 1 |
 | Braintrust | auto | ashby | 2 / 35 |
-| Braze | auto | greenhouse | 20 / 358 |
+| Braze | auto | greenhouse | 20 / 364 |
 | Brex | auto | greenhouse | 20 / 271 |
 | Candid Health | auto | ashby | 6 / 31 |
-| CaptivateIQ | auto | ashby | 4 / 21 |
+| CaptivateIQ | auto | ashby | 4 / 20 |
 | Cartesia | auto | ashby | 2 / 21 |
 | Cavnue | auto | greenhouse | 0 / 0 |
-| Cerebras | auto | ashby | 1 / 131 |
+| Cerebras | auto | ashby | 1 / 108 |
 | Character.AI | auto | ashby | 0 / 13 |
-| Checkr | auto | greenhouse | 8 / 38 |
-| Chime | auto | greenhouse | 8 / 78 |
+| Checkr | auto | greenhouse | 7 / 37 |
+| Chime | auto | greenhouse | 8 / 79 |
 | Clarify | auto | ashby | 1 / 4 |
 | ClassDojo | auto | ashby | 3 / 12 |
-| Clay | curated | ashby | 9 / 63 |
-| ClickHouse | auto | ashby | 15 / 207 |
-| Cloudflare | curated | greenhouse | 26 / 539 |
-| CodeRabbit | auto | ashby | 6 / 61 |
-| Cognition | auto | ashby | 6 / 119 |
+| Clay | curated | ashby | 9 / 64 |
+| ClickHouse | auto | ashby | 15 / 214 |
+| Cloudflare | curated | greenhouse | 24 / 543 |
+| CodeRabbit | auto | ashby | 5 / 58 |
+| Cognition | auto | ashby | 6 / 118 |
 | Cohere | curated | ashby | 1 / 118 |
-| Commure | auto | ashby | 2 / 73 |
+| Commure | auto | ashby | 2 / 72 |
 | Confluent | auto | ashby | 0 / 0 |
-| Constructor | curated | ashby | 6 / 35 |
-| Conveo | auto | ashby | 0 / 23 |
-| CoreWeave | auto | greenhouse | 26 / 317 |
-| Corti | auto | ashby | 0 / 5 |
+| Constructor | curated | ashby | 6 / 36 |
+| Conveo | auto | ashby | 1 / 24 |
+| CoreWeave | auto | greenhouse | 27 / 317 |
+| Corti | auto | ashby | 0 / 6 |
 | Credal | auto | ashby | 0 / 6 |
-| Cresta | curated | greenhouse | 4 / 73 |
-| Crusoe | auto | ashby | 12 / 298 |
+| Cresta | curated | greenhouse | 4 / 70 |
+| Crusoe | auto | ashby | 12 / 290 |
 | Customer.io | auto | greenhouse | 3 / 22 |
-| Databricks | curated | greenhouse | 38 / 880 |
-| Datadog | auto | greenhouse | 30 / 391 |
-| Decagon | curated | ashby | 8 / 94 |
-| Deepgram | auto | ashby | 8 / 40 |
+| Databricks | curated | greenhouse | 40 / 884 |
+| Datadog | auto | greenhouse | 28 / 387 |
+| Decagon | curated | ashby | 8 / 92 |
+| Deepgram | auto | ashby | 8 / 41 |
 | Deepnote | auto | ashby | 0 / 3 |
 | Delphi | auto | ashby | 0 / 6 |
 | Descript | auto | greenhouse | 1 / 10 |
@@ -74,96 +74,97 @@ _Auto-generated 2026-12-01 09:17. Watched via the public Greenhouse / Lever / As
 | Dust | auto | ashby | 1 / 34 |
 | ElevenLabs | auto | ashby | 4 / 106 |
 | Elicit | auto | ashby | 1 / 13 |
-| EliseAI | auto | ashby | 13 / 107 |
+| EliseAI | auto | ashby | 13 / 106 |
 | Encord | auto | ashby | 0 / 32 |
 | Enterpret | auto | greenhouse | 1 / 16 |
-| Everlaw | auto | greenhouse | 6 / 39 |
-| Exa | auto | ashby | 4 / 77 |
-| Faire | auto | greenhouse | 6 / 73 |
+| Everlaw | auto | greenhouse | 6 / 40 |
+| Exa | auto | ashby | 4 / 79 |
+| Faire | auto | greenhouse | 6 / 74 |
 | Fal | auto | ashby | 1 / 50 |
 | Federato | auto | greenhouse | 0 / 9 |
-| Fervo | auto | greenhouse | 1 / 60 |
-| Figma | auto | greenhouse | 10 / 135 |
-| Figure | curated | greenhouse | 2 / 33 |
-| Fivetran | auto | greenhouse | 14 / 185 |
-| Flexport | auto | greenhouse | 4 / 209 |
-| Form Energy | auto | ashby | 0 / 206 |
+| Fervo | auto | greenhouse | 1 / 59 |
+| Figma | auto | greenhouse | 10 / 136 |
+| Figure | curated | greenhouse | 2 / 31 |
+| Fivetran | auto | greenhouse | 15 / 185 |
+| Flexport | auto | greenhouse | 4 / 213 |
+| Form Energy | auto | ashby | 0 / 201 |
 | Gainsight | auto | ashby | 2 / 18 |
-| Gamma | auto | ashby | 2 / 19 |
+| Gamma | auto | ashby | 3 / 20 |
 | Genspark | auto | ashby | 0 / 8 |
-| Glean | curated | greenhouse | 15 / 119 |
-| Gong | auto | greenhouse | 1 / 77 |
+| Glean | curated | greenhouse | 15 / 115 |
+| Gong | auto | greenhouse | 1 / 78 |
 | Google | curated | google | 41 / 75 |
 | Gorgias | auto | ashby | 0 / 15 |
-| Group14 Technologies | auto | greenhouse | 2 / 9 |
-| Gusto | auto | greenhouse | 6 / 84 |
-| Harness | auto | greenhouse | 6 / 69 |
-| Harvey | curated | ashby | 44 / 378 |
-| Headway | auto | ashby | 8 / 85 |
+| Group14 Technologies | auto | greenhouse | 2 / 8 |
+| Gusto | auto | greenhouse | 5 / 81 |
+| Harness | auto | greenhouse | 5 / 70 |
+| Harvey | curated | ashby | 44 / 379 |
+| Headway | auto | ashby | 7 / 84 |
 | Hebbia | curated | ashby | 2 / 23 |
-| Hex | auto | ashby | 2 / 43 |
+| Hex | auto | ashby | 2 / 45 |
 | Hightouch | curated | ashby | 0 / 1 |
-| Hippocratic AI | curated | ashby | 4 / 49 |
+| Hippocratic AI | curated | ashby | 5 / 51 |
 | Honeycomb | auto | greenhouse | 4 / 17 |
-| Human Interest | auto | greenhouse | 3 / 58 |
+| Human Interest | auto | greenhouse | 3 / 56 |
 | hyperexponential | auto | ashby | 0 / 38 |
 | Imbue | auto | greenhouse | 2 / 2 |
 | Instawork | auto | greenhouse | 3 / 53 |
-| Intercom | auto | greenhouse | 6 / 132 |
+| Intercom | auto | greenhouse | 6 / 129 |
 | Jeeves | auto | lever | 2 / 90 |
 | Juicebox | auto | ashby | 12 / 43 |
 | Julius AI | auto | ashby | 0 / 6 |
 | Kalepa | auto | greenhouse | 0 / 12 |
-| Kalshi | auto | ashby | 4 / 43 |
-| Klaviyo | auto | greenhouse | 5 / 125 |
-| Kodiak Robotics | auto | greenhouse | 1 / 47 |
-| Kong | auto | ashby | 6 / 118 |
-| Lambda | auto | ashby | 8 / 98 |
-| LangChain | auto | ashby | 5 / 101 |
+| Kalshi | auto | ashby | 4 / 42 |
+| Klaviyo | auto | greenhouse | 5 / 126 |
+| Kodiak Robotics | auto | greenhouse | 1 / 46 |
+| Kong | auto | ashby | 7 / 117 |
+| Lambda | auto | ashby | 9 / 101 |
+| LangChain | auto | ashby | 5 / 100 |
 | Lattice | auto | greenhouse | 0 / 2 |
-| LaunchDarkly | auto | greenhouse | 2 / 33 |
+| LaunchDarkly | auto | greenhouse | 2 / 35 |
 | Legora | auto | ashby | 9 / 334 |
 | Level AI | auto | lever | 1 / 19 |
-| Linear | auto | ashby | 0 / 30 |
+| Linear | auto | ashby | 0 / 31 |
 | Liquid AI | auto | ashby | 1 / 2 |
 | Lorikeet | auto | ashby | 3 / 16 |
-| Lovable | auto | ashby | 1 / 78 |
-| Lucid | auto | greenhouse | 0 / 514 |
+| Lovable | auto | ashby | 1 / 77 |
+| Lucid | auto | greenhouse | 0 / 512 |
 | Luma AI | curated | ashby | 0 / 11 |
-| Lyft | curated | greenhouse | 6 / 149 |
+| Lyft | curated | greenhouse | 6 / 147 |
 | Magic | curated | ashby | 0 / 8 |
 | Mercor | auto | ashby | 12 / 104 |
-| Mercury | auto | greenhouse | 10 / 66 |
+| Mercury | auto | greenhouse | 9 / 66 |
 | Mintlify | auto | ashby | 1 / 5 |
-| Mixpanel | auto | greenhouse | 9 / 39 |
-| Modal | auto | ashby | 5 / 52 |
-| MongoDB | auto | greenhouse | 15 / 419 |
+| Mixpanel | auto | greenhouse | 9 / 38 |
+| Modal | auto | ashby | 5 / 53 |
+| MongoDB | auto | greenhouse | 16 / 424 |
 | MotherDuck | auto | ashby | 0 / 5 |
 | Motional | auto | greenhouse | 3 / 75 |
-| n8n | auto | ashby | 0 / 83 |
-| Nabla | auto | ashby | 1 / 11 |
-| Notion | auto | ashby | 13 / 177 |
-| Nuro | curated | greenhouse | 10 / 106 |
+| n8n | auto | ashby | 1 / 90 |
+| Nabla | auto | ashby | 1 / 10 |
+| Notion | auto | ashby | 13 / 180 |
+| Nuro | curated | greenhouse | 10 / 105 |
 | Observe.AI | auto | greenhouse | 1 / 10 |
-| Okta | auto | greenhouse | 13 / 359 |
+| Okta | auto | greenhouse | 13 / 367 |
 | Omni | auto | ashby | 2 / 32 |
-| OpenAI | curated | ashby | 69 / 864 |
+| Oneleet | auto (new today) | ashby | 4 / 10 |
+| OpenAI | curated | ashby | 68 / 866 |
 | OpenEvidence | auto | ashby | 0 / 0 |
-| OpenRouter | auto | ashby | 4 / 27 |
+| OpenRouter | auto | ashby | 4 / 26 |
 | Orb | auto | ashby | 0 / 0 |
 | Outset | auto | ashby | 5 / 33 |
-| Paddle | auto | ashby | 0 / 13 |
+| Paddle | auto | ashby | 0 / 12 |
 | Pelago | auto | greenhouse | 2 / 13 |
 | PermitFlow | auto | ashby | 7 / 28 |
-| Perplexity | curated | ashby | 15 / 148 |
-| Plaid | auto | ashby | 15 / 143 |
+| Perplexity | curated | ashby | 14 / 146 |
+| Plaid | auto | ashby | 15 / 142 |
 | PolyAI | auto | greenhouse | 0 / 11 |
 | Poolside | auto | ashby | 0 / 4 |
 | PostHog | auto | ashby | 3 / 9 |
-| Prolific | auto | greenhouse | 3 / 31 |
+| Prolific | auto | greenhouse | 3 / 33 |
 | Pryon | auto | lever | 0 / 3 |
 | Qventus | auto | greenhouse | 2 / 14 |
-| Radiant | auto | ashby | 10 / 44 |
+| Radiant | auto | ashby | 10 / 47 |
 | Ramp | auto | ashby | 13 / 181 |
 | Reducto | auto | ashby | 5 / 39 |
 | Redwood Materials | auto | greenhouse | 1 / 94 |
@@ -171,55 +172,54 @@ _Auto-generated 2026-12-01 09:17. Watched via the public Greenhouse / Lever / As
 | Reka | auto | ashby | 0 / 3 |
 | Render | auto | ashby | 6 / 39 |
 | Replit | auto | ashby | 1 / 39 |
-| RevenueCat | auto | ashby | 0 / 11 |
+| RevenueCat | auto | ashby | 0 / 10 |
 | Rime | auto | ashby | 0 / 2 |
-| Samsara | auto | greenhouse | 36 / 306 |
-| Saronic | auto | ashby | 8 / 312 |
-| Scale AI | auto | greenhouse | 8 / 157 |
+| Samsara | auto | greenhouse | 35 / 293 |
+| Saronic | auto | ashby | 8 / 313 |
+| Scale AI | auto | greenhouse | 8 / 160 |
 | Serve Robotics | auto | ashby | 1 / 13 |
-| Sierra | curated | ashby | 11 / 202 |
+| Sierra | curated | ashby | 11 / 201 |
 | Sigma Computing | auto | greenhouse | 14 / 83 |
 | Simon Data | auto | ashby | 0 / 2 |
 | Sixfold | auto | greenhouse | 2 / 3 |
 | Skydio | auto | ashby | 11 / 187 |
-| Snowflake | curated | ashby | 18 / 381 |
+| Snowflake | curated | ashby | 18 / 385 |
+| Solve Intelligence | auto (new today) | ashby | 2 / 18 |
 | Sourcegraph | curated | greenhouse | 0 / 7 |
-| Span | auto | ashby | 2 / 33 |
+| Span | auto | ashby | 2 / 32 |
 | Stigg | auto | ashby | 0 / 2 |
-| Stripe | auto | greenhouse | 58 / 767 |
+| Stripe | auto | greenhouse | 60 / 764 |
 | Suki AI | auto | greenhouse | 1 / 10 |
-| Suno | auto | ashby | 3 / 55 |
-| Supabase | auto | ashby | 8 / 82 |
+| Suno | auto | ashby | 3 / 53 |
+| Supabase | auto | ashby | 8 / 83 |
 | Sweep | auto | ashby | 1 / 7 |
 | Synthesia | auto | ashby | 0 / 22 |
-| Temporal | auto | ashby | 9 / 89 |
+| Temporal | auto | ashby | 9 / 91 |
 | Tennr | auto | ashby | 1 / 24 |
 | Terawatt Infrastructure | auto | lever | 0 / 12 |
 | Thinking Machines Lab | auto | ashby | 5 / 59 |
 | Together AI | auto | greenhouse | 8 / 81 |
-| Uber | curated | uber | 47 / 842 |
+| Uber | curated | uber | 49 / 863 |
 | Unstructured | auto | ashby | 0 / 4 |
-| Vanta | auto | ashby | 8 / 60 |
+| Vanta | auto | ashby | 7 / 58 |
 | Vapi | curated | ashby | 1 / 5 |
-| Vercel | auto | greenhouse | 6 / 86 |
-| Verkada | auto | greenhouse | 18 / 343 |
-| Verkor | auto | lever | 0 / 40 |
+| Vercel | auto | greenhouse | 5 / 84 |
+| Verkada | auto | greenhouse | 18 / 341 |
+| Verkor | auto | lever | 0 / 41 |
 | Vetcove | auto | ashby | 4 / 28 |
 | Waabi | auto | lever | 4 / 79 |
 | Watershed | auto | ashby | 4 / 42 |
-| Waymo | auto | greenhouse | 29 / 353 |
-| Wayve | auto | ashby | 5 / 152 |
-| Webflow | auto | ashby | 2 / 30 |
+| Waymo | auto | greenhouse | 29 / 355 |
+| Wayve | auto | ashby | 4 / 151 |
+| Webflow | auto | ashby | 1 / 29 |
 | Wonderschool | auto | greenhouse | 7 / 41 |
 | Writer | curated | ashby | 0 / 45 |
-| Xendit | auto | greenhouse | 0 / 17 |
+| Xendit | auto | greenhouse | 0 / 15 |
 | Zapier | auto | ashby | 0 / 8 |
-| Zoox | curated | lever | 29 / 246 |
+| Zoox | curated | lever | 30 / 245 |
 
-## ⏳ In discovery backlog — 49 left (~2 added/day)
+## ⏳ In discovery backlog — 47 left (~2 added/day)
 
-- Oneleet — 
-- Solve Intelligence — 
 - Confido — 
 - Duffel — 
 - Tailor — 
