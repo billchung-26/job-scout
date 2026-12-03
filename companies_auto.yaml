@@ -526,3 +526,9 @@ companies:
 - name: Solve Intelligence
   ats: ashby
   slug: solveintelligence
+- name: Confido
+  ats: ashby
+  slug: confido
+- name: Duffel
+  ats: ashby
+  slug: duffel
