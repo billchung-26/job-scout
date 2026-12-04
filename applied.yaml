@@ -255,3 +255,6 @@ applied:
   # --- applied 2026-12-04 (mark_applied.py) ---
   - {company: Gamma, role: "Senior Product Manager, Connect", url: "https://jobs.ashbyhq.com/gamma/098cd7f3-fc6f-49d8-8001-4f5d73c9374e"}
   - {company: Apple, role: "Senior Product Manager, Customer Support Shopping Applications, Apple Store Online", url: "https://jobs.apple.com/en-us/details/200697516/senior-product-manager-customer-support-shopping-applications-apple-store-online"}
+  # --- applied 2026-12-04 (mark_applied.py) ---
+  - {company: Google, role: "Product Manager, Cloud Billing", url: "https://www.google.com/about/careers/applications/jobs/results/105896046105633478-product-manager,-cloud-billing"}
+  - {company: Google, role: "Product Manager, Retail Media Networks, DV360 + SA360", url: "https://www.google.com/about/careers/applications/jobs/results/129996941554524870-product-manager,-retail-media-networks,-dv360-+-sa360"}
