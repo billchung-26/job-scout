@@ -250,3 +250,5 @@ applied:
   - {company: Datadog, role: "Senior Platform Product Manager, FinOps", url: "https://careers.datadoghq.com/detail/8414413/?gh_jid=8414413"}
   - {company: Uber, role: "Sr Product Manager, Mobility Matching", url: "https://jobs.uber.com/en/jobs/304547/"}
   - {company: ClassDojo, role: "Monetization Growth Product Manager", url: "https://jobs.ashbyhq.com/ClassDojo/c13ff9a3-71a1-4353-83e1-de5cbbf14a37"}
+  # --- applied 2026-12-04 (mark_applied.py) ---
+  - {company: Airbnb, role: "Senior Program Operations Manager", url: "https://careers.airbnb.com/positions/8412834?gh_jid=8412834"}
