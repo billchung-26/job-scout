@@ -532,3 +532,9 @@ companies:
 - name: Duffel
   ats: ashby
   slug: duffel
+- name: Tailor
+  ats: ashby
+  slug: tailor
+- name: Astranis
+  ats: greenhouse
+  slug: astranis
