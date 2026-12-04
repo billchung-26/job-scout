@@ -1,6 +1,7 @@
 # Google alert e-mails already ingested (message id: e-mail date). Written by google_ingest.py;
 # entries older than 45 days are pruned.
 ingested:
+  1a1fbce7e47fddc7: '2026-11-21'
   1a20bf5b46981e32: '2026-11-24'
   1a21fdb0552eda3e: '2026-11-28'
   1a2300247dd0fa60: '2026-12-01'
