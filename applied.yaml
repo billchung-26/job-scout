@@ -258,3 +258,8 @@ applied:
   # --- applied 2026-12-04 (mark_applied.py) ---
   - {company: Google, role: "Product Manager, Cloud Billing", url: "https://www.google.com/about/careers/applications/jobs/results/105896046105633478-product-manager,-cloud-billing"}
   - {company: Google, role: "Product Manager, Retail Media Networks, DV360 + SA360", url: "https://www.google.com/about/careers/applications/jobs/results/129996941554524870-product-manager,-retail-media-networks,-dv360-+-sa360"}
+  # --- applied 2026-12-05 (mark_applied.py) ---
+  - {company: app.careerpuck.com, role: "(not in the current list)", url: "https://app.careerpuck.com/job-board/lyft/job/8971800002?gh_jid=8971800002"}
+  - {company: app.careerpuck.com, role: "(not in the current list)", url: "https://app.careerpuck.com/job-board/lyft/job/8971779002?gh_jid=8971779002"}
+  - {company: jobs.ashbyhq.com, role: "(not in the current list)", url: "https://jobs.ashbyhq.com/Crusoe/b7c56a8a-2dc0-4614-aa67-b8b3566acdc8"}
+  - {company: job-boards.greenhouse.io, role: "(not in the current list)", url: "https://job-boards.greenhouse.io/gleanwork/jobs/4760899005"}
